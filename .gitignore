@@ -33,5 +33,8 @@ yarn.lock
 .idea
 *.iml
 
+# local agent memory (not shared via git; use HANDOFF.md for handoff)
+.workbuddy/
+
 # inventory build intermediates (local Excel copies/JSON)
 .inventory-tmp/
